@@ -12,6 +12,7 @@ Initial official record. P00 remains open; approved decisions do not constitute 
 | P00.06 | [Work and learning methodology](P00.06.md) | Approved (D) |
 | P00.07 | [Agent organization and autonomy](P00.07.md) | Approved (D) |
 | P00.08 | [Documentation and knowledge management](P00.08.md) | Approved (D) |
-| P00.09 | Publishing, communication and Building in Public | Pending |
+| P00.09 | [Publishing, communication and Building in Public](P00.09.md) | Approved (D) |
+| P00.10 | Success criteria and indicators | Pending |
 
 The journal records curated progress and lessons; Git history preserves superseded decisions.

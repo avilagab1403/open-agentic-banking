@@ -10,7 +10,7 @@ Building in Public and Learning in Public mean sharing meaningful progress throu
 
 Maintain distinct working material, curated public documentation and audience-adapted social publications. Public documentation is bilingual. Review factual accuracy, confidentiality, attribution, licensing, and evidence before publication. Do not present unvalidated work as operational, certified or production-ready. Correct substantive public errors transparently without exposing internal exchanges. Follow SECURITY.md for sensitive findings.
 
-Once a decision or public text has been approved by the project owner, its curated version may be published directly in the authorized destination without a second editorial approval. Channel choices, publication cadence and the remaining detailed workflow are pending P00.09.
+Once a decision or public text has been approved by the project owner, its curated version may be published directly in the authorized destination without a second editorial approval. The approved [multichannel strategy (P00.09)](docs/en/foundations/P00.09.md) defines continuous publication in GitHub and the future website, updates on X as developments arise, weekly or fortnightly LinkedIn content and YouTube demonstrations as needed. Channel setup and access remain pending.
 
 ## Español
 
@@ -22,4 +22,4 @@ Building in Public y Learning in Public consisten en compartir avances relevante
 
 Diferenciar material interno de trabajo, documentación pública curada y publicaciones adaptadas a cada audiencia. La documentación pública es bilingüe. Revisar exactitud, confidencialidad, atribución, licencias y evidencia antes de publicar. No presentar trabajos sin validar como operativos, certificados o aptos para producción. Corregir errores públicos sustanciales con transparencia sin exponer intercambios internos. Aplicar SECURITY.md para hallazgos sensibles.
 
-Una vez aprobada una definición o un texto público por la dirección del proyecto, su versión curada puede publicarse directamente en el destino autorizado, sin una segunda aprobación editorial. La selección de canales, frecuencia de publicación y el resto del flujo detallado quedan pendientes de P00.09.
+Una vez aprobada una definición o un texto público por la dirección del proyecto, su versión curada puede publicarse directamente en el destino autorizado, sin una segunda aprobación editorial. La [estrategia multicanal aprobada (P00.09)](docs/es/foundations/P00.09.md) establece publicación continua en GitHub y el futuro sitio web, avances en X según novedades, contenido semanal o quincenal en LinkedIn y demostraciones en YouTube según necesidad. La configuración y el acceso a los canales quedan pendientes.

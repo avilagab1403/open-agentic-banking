@@ -1,5 +1,9 @@
 # Changelog / Historial
 
+## Unreleased / Próximos cambios
+
+- P00.09 approved and published in both languages; editorial policy and indexes updated. / P00.09 aprobada y publicada en ambos idiomas; política editorial e índices actualizados.
+
 ## v0.0.1 — Initial documentation baseline / Base documental inicial
 
 - Added curated bilingual records P00.01–P00.08, project manifesto and roadmap.
