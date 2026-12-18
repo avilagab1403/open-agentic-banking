@@ -14,6 +14,7 @@ Registro oficial inicial. P00 continúa abierto; las decisiones aprobadas no con
 | P00.08 | [Documentación y gestión del conocimiento](P00.08.md) | Aprobada (D) |
 | P00.09 | [Publicación, comunicación y Building in Public](P00.09.md) | Aprobada (D) |
 | P00.10 | [Criterios de éxito e indicadores](P00.10.md) | Aprobada (D) |
-| P00.11 | Alcance experimental, restricciones y entornos de ejecución | Pendiente |
+| P00.11 | [Alcance experimental, restricciones y entornos de ejecución](P00.11.md) | Aprobada (D) |
+| P00.12 | Estrategia de construcción incremental y entregables públicos | Pendiente |
 
 La bitácora registra avances y lecciones curados; el historial Git conserva las decisiones reemplazadas.

@@ -14,6 +14,7 @@ Initial official record. P00 remains open; approved decisions do not constitute 
 | P00.08 | [Documentation and knowledge management](P00.08.md) | Approved (D) |
 | P00.09 | [Publishing, communication and Building in Public](P00.09.md) | Approved (D) |
 | P00.10 | [Success criteria and indicators](P00.10.md) | Approved (D) |
-| P00.11 | Experimental scope, restrictions and execution environments | Pending |
+| P00.11 | [Experimental scope, restrictions and execution environments](P00.11.md) | Approved (D) |
+| P00.12 | Incremental construction strategy and public deliverables | Pending |
 
 The journal records curated progress and lessons; Git history preserves superseded decisions.

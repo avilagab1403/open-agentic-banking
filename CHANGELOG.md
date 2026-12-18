@@ -2,6 +2,8 @@
 
 ## Unreleased / Próximos cambios
 
+- P00.11 approved and published in both languages: experimental scope, restrictions and planned environments. / P00.11 aprobada y publicada en ambos idiomas: alcance experimental, restricciones y entornos previstos.
+
 - P00.10 approved and published in both languages: multidimensional success criteria and indicative metrics. / P00.10 aprobada y publicada en ambos idiomas: criterios de éxito multidimensionales e indicadores orientativos.
 
 - P00.09 approved and published in both languages; editorial policy and indexes updated. / P00.09 aprobada y publicada en ambos idiomas; política editorial e índices actualizados.
