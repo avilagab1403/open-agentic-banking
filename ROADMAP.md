@@ -35,6 +35,7 @@ Alcance propuesto, no cronograma ni compromiso de implementación. Seguridad, ri
 
 - v0.0.1: initial documentation baseline; P00.01–P00.08 approved.
 - Subsequent approved decision / Decisión posterior aprobada: P00.09, hybrid multichannel publishing strategy.
-- Next / Próximo: P00.10, success criteria and indicators; review the foundations before declaring P00 complete.
+- Subsequent approved decision / Decisión posterior aprobada: P00.10, multidimensional success criteria and indicators.
+- Next / Próximo: P00.11, experimental scope, restrictions and execution environments; review the foundations before declaring P00 complete.
 - Proposed following milestone / Hito posterior propuesto: public documentation website and editorial journal.
 - No dates or production scope are committed / No hay fechas ni alcance productivo comprometidos.

@@ -13,6 +13,7 @@ Registro oficial inicial. P00 continúa abierto; las decisiones aprobadas no con
 | P00.07 | [Organización y autonomía de agentes](P00.07.md) | Aprobada (D) |
 | P00.08 | [Documentación y gestión del conocimiento](P00.08.md) | Aprobada (D) |
 | P00.09 | [Publicación, comunicación y Building in Public](P00.09.md) | Aprobada (D) |
-| P00.10 | Criterios de éxito e indicadores | Pendiente |
+| P00.10 | [Criterios de éxito e indicadores](P00.10.md) | Aprobada (D) |
+| P00.11 | Alcance experimental, restricciones y entornos de ejecución | Pendiente |
 
 La bitácora registra avances y lecciones curados; el historial Git conserva las decisiones reemplazadas.
