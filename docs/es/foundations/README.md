@@ -15,6 +15,7 @@ Registro oficial inicial. P00 continúa abierto; las decisiones aprobadas no con
 | P00.09 | [Publicación, comunicación y Building in Public](P00.09.md) | Aprobada (D) |
 | P00.10 | [Criterios de éxito e indicadores](P00.10.md) | Aprobada (D) |
 | P00.11 | [Alcance experimental, restricciones y entornos de ejecución](P00.11.md) | Aprobada (D) |
-| P00.12 | Estrategia de construcción incremental y entregables públicos | Pendiente |
+| P00.12 | [Estrategia de construcción incremental y entregables públicos](P00.12.md) | Aprobada (D) |
+| P00.13 | Gestión del backlog, priorización y dependencias | Pendiente |
 
 La bitácora registra avances y lecciones curados; el historial Git conserva las decisiones reemplazadas.
