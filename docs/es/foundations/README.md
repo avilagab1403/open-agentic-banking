@@ -1,0 +1,17 @@
+# Fundación del proyecto
+
+Registro oficial inicial. P00 continúa abierto; las decisiones aprobadas no constituyen una certificación técnica ni regulatoria.
+
+| ID | Definición | Estado |
+|---|---|---|
+| P00.01 | [Naturaleza y alcance](P00.01.md) | Aprobada (D) |
+| P00.02 | [Identidad y denominación](P00.02.md) | Aprobada (B) |
+| P00.03 | [Idioma y alcance geográfico](P00.03.md) | Aprobada (D) |
+| P00.04 | [Licenciamiento y propiedad intelectual](P00.04.md) | Aprobada (B) |
+| P00.05 | [Gobierno y comunidad](P00.05.md) | Aprobada (D) |
+| P00.06 | [Metodología de trabajo y aprendizaje](P00.06.md) | Aprobada (D) |
+| P00.07 | [Organización y autonomía de agentes](P00.07.md) | Aprobada (D) |
+| P00.08 | [Documentación y gestión del conocimiento](P00.08.md) | Aprobada (D) |
+| P00.09 | Publicación, comunicación y Building in Public | Pendiente |
+
+La bitácora registra avances y lecciones curados; el historial Git conserva las decisiones reemplazadas.
