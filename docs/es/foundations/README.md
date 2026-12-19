@@ -19,6 +19,7 @@ Registro oficial inicial. P00 continúa abierto; las decisiones aprobadas no con
 | P00.13 | [Gestión del backlog, priorización y dependencias](P00.13.md) | Aprobada (D) |
 | P00.14 | [Gestión de calidad, revisiones y criterios de aceptación](P00.14.md) | Aprobada (D) |
 | P00.15 | [Gestión de riesgos, restricciones y viabilidad del proyecto](P00.15.md) | Aprobada (D) |
-| P00.16 | Gestión de cambios, evolución y versionado del proyecto | Pendiente |
+| P00.16 | [Gestión de cambios, evolución y versionado del proyecto](P00.16.md) | Aprobada (D) |
+| P00.17 | Criterios de cierre fundacional y transición hacia el diseño del banco | Pendiente |
 
 La bitácora registra avances y lecciones curados; el historial Git conserva las decisiones reemplazadas.

@@ -41,6 +41,7 @@ Alcance propuesto, no cronograma ni compromiso de implementación. Seguridad, ri
 - Subsequent approved decision / Decisión posterior aprobada: P00.13, hierarchical multidimensional master backlog.
 - Subsequent approved decision / Decisión posterior aprobada: P00.14, comprehensive risk-based quality management.
 - Subsequent approved decision / Decisión posterior aprobada: P00.15, comprehensive preventive and continuous project risk management.
-- Next / Próximo: P00.16, change management, evolution and project versioning; review the foundations before declaring P00 complete.
+- Subsequent approved decision / Decisión posterior aprobada: P00.16, hybrid versioning with formal change management.
+- Next / Próximo: P00.17, foundation closure criteria and transition to banking design.
 - Proposed following milestone / Hito posterior propuesto: public documentation website and editorial journal.
 - No dates or production scope are committed / No hay fechas ni alcance productivo comprometidos.

@@ -2,6 +2,8 @@
 
 ## Unreleased / Próximos cambios
 
+- P00.16 approved and published in both languages: hybrid versioning and formal change management. / P00.16 aprobada y publicada en ambos idiomas: versionado híbrido y gestión formal de cambios.
+
 - P00.15 approved and published in both languages: continuous risk management, constraints and feasibility. / P00.15 aprobada y publicada en ambos idiomas: gestión continua de riesgos, restricciones y viabilidad.
 
 - P00.14 approved and published in both languages: risk-based quality, independent review and acceptance criteria. / P00.14 aprobada y publicada en ambos idiomas: calidad basada en riesgo, revisión independiente y criterios de aceptación.

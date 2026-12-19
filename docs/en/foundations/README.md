@@ -19,6 +19,7 @@ Initial official record. P00 remains open; approved decisions do not constitute 
 | P00.13 | [Backlog management, prioritization and dependencies](P00.13.md) | Approved (D) |
 | P00.14 | [Quality management, reviews and acceptance criteria](P00.14.md) | Approved (D) |
 | P00.15 | [Project risk management, constraints and feasibility](P00.15.md) | Approved (D) |
-| P00.16 | Change management, evolution and project versioning | Pending |
+| P00.16 | [Change management, evolution and project versioning](P00.16.md) | Approved (D) |
+| P00.17 | Foundation closure criteria and transition to banking design | Pending |
 
 The journal records curated progress and lessons; Git history preserves superseded decisions.
