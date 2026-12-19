@@ -18,6 +18,7 @@ Registro oficial inicial. P00 continúa abierto; las decisiones aprobadas no con
 | P00.12 | [Estrategia de construcción incremental y entregables públicos](P00.12.md) | Aprobada (D) |
 | P00.13 | [Gestión del backlog, priorización y dependencias](P00.13.md) | Aprobada (D) |
 | P00.14 | [Gestión de calidad, revisiones y criterios de aceptación](P00.14.md) | Aprobada (D) |
-| P00.15 | Gestión de riesgos, restricciones y viabilidad del proyecto | Pendiente |
+| P00.15 | [Gestión de riesgos, restricciones y viabilidad del proyecto](P00.15.md) | Aprobada (D) |
+| P00.16 | Gestión de cambios, evolución y versionado del proyecto | Pendiente |
 
 La bitácora registra avances y lecciones curados; el historial Git conserva las decisiones reemplazadas.
