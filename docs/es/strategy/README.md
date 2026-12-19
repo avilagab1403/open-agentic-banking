@@ -11,4 +11,5 @@ Diseño conceptual del banco de referencia. Las decisiones aprobadas no implican
 | P01.03 | [Principios fundamentales e irrenunciables del Banco Agéntico](P01.03.md) | Aprobada (E) |
 | P01.04 | [Modelo de relación entre el banco y el cliente](P01.04.md) | Aprobada (D) |
 | P01.05 | [Autonomía, control y soberanía financiera del cliente](P01.05.md) | Aprobada (D) |
-| P01.06 | Equilibrio entre los intereses del cliente y la sostenibilidad comercial del banco | Pendiente |
+| P01.06 | [Equilibrio entre los intereses del cliente y la sostenibilidad comercial del banco](P01.06.md) | Aprobada (D) |
+| P01.07 | Posicionamiento del banco dentro del ecosistema financiero y no financiero | Pendiente |

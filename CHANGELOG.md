@@ -2,6 +2,8 @@
 
 ## Unreleased / Próximos cambios
 
+- P01.06 approved and published in both languages: shared value creation for customers, the bank and its ecosystem. / P01.06 aprobada y publicada en ambos idiomas: generación de valor compartido para el cliente, el banco y su ecosistema.
+
 - P01.05 approved and published in both languages: hybrid, granular and configurable customer autonomy. / P01.05 aprobada y publicada en ambos idiomas: autonomía del cliente híbrida, granular y configurable.
 
 - P01.04 approved and published in both languages: adaptive and multidirectional bank–customer relationship. / P01.04 aprobada y publicada en ambos idiomas: relación adaptativa y multidireccional entre el banco y el cliente.

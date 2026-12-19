@@ -11,4 +11,5 @@ Conceptual design of the reference bank. Approved decisions do not imply impleme
 | P01.03 | [Fundamental and non-negotiable principles of the Agentic Bank](P01.03.md) | Approved (E) |
 | P01.04 | [Bank–customer relationship model](P01.04.md) | Approved (D) |
 | P01.05 | [Customer autonomy, control and financial sovereignty](P01.05.md) | Approved (D) |
-| P01.06 | Balance between customer interests and the bank's commercial sustainability | Pending |
+| P01.06 | [Balance between customer interests and the bank's commercial sustainability](P01.06.md) | Approved (D) |
+| P01.07 | Positioning of the bank within financial and non-financial ecosystems | Pending |
