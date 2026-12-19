@@ -13,4 +13,5 @@ Diseño conceptual del banco de referencia. Las decisiones aprobadas no implican
 | P01.05 | [Autonomía, control y soberanía financiera del cliente](P01.05.md) | Aprobada (D) |
 | P01.06 | [Equilibrio entre los intereses del cliente y la sostenibilidad comercial del banco](P01.06.md) | Aprobada (D) |
 | P01.07 | [Posicionamiento del banco dentro del ecosistema financiero y no financiero](P01.07.md) | Aprobada (D) |
-| P01.08 | Alcance de la inteligencia financiera y generación de oportunidades para el cliente | Pendiente |
+| P01.08 | [Alcance de la inteligencia financiera y generación de oportunidades para el cliente](P01.08.md) | Aprobada (D) |
+| P01.09 | Alcance de la transformación agéntica dentro de la propia organización bancaria | Pendiente |

@@ -13,4 +13,5 @@ Conceptual design of the reference bank. Approved decisions do not imply impleme
 | P01.05 | [Customer autonomy, control and financial sovereignty](P01.05.md) | Approved (D) |
 | P01.06 | [Balance between customer interests and the bank's commercial sustainability](P01.06.md) | Approved (D) |
 | P01.07 | [Positioning of the bank within financial and non-financial ecosystems](P01.07.md) | Approved (D) |
-| P01.08 | Scope of financial intelligence and customer opportunity generation | Pending |
+| P01.08 | [Scope of financial intelligence and customer opportunity generation](P01.08.md) | Approved (D) |
+| P01.09 | Scope of agentic transformation within the banking organization | Pending |

@@ -2,6 +2,8 @@
 
 ## Unreleased / Próximos cambios
 
+- P01.08 approved and published in both languages: comprehensive financial intelligence and active customer opportunity generation. / P01.08 aprobada y publicada en ambos idiomas: inteligencia financiera integral y generación activa de oportunidades para el cliente.
+
 - P01.07 approved and published in both languages: open platform and multidirectional ecosystem participation. / P01.07 aprobada y publicada en ambos idiomas: plataforma abierta y participación multidireccional en ecosistemas.
 
 - P01.06 approved and published in both languages: shared value creation for customers, the bank and its ecosystem. / P01.06 aprobada y publicada en ambos idiomas: generación de valor compartido para el cliente, el banco y su ecosistema.
