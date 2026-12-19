@@ -34,7 +34,8 @@ Alcance propuesto, no cronograma ni compromiso de implementación. Seguridad, ri
 ## Current milestone / Hito actual
 
 - v0.1.0: P00.01–P00.17 approved, documented and consolidated. / Definiciones aprobadas, documentadas y consolidadas.
-- P01: conceptual banking design begins. / Comienza el diseño conceptual del banco.
+- P01: conceptual banking design in progress. P01.01 approved; P01.02 next. / Diseño conceptual del banco en curso. P01.01 aprobada; sigue P01.02.
+- [Strategic decisions (EN)](docs/en/strategy/README.md) · [Definiciones estratégicas (ES)](docs/es/strategy/README.md)
 - Operational work remains pending in [GitHub Issues](https://github.com/avilagab1403/open-agentic-banking/issues), including website, agent pilot and backlog configuration. / Pendientes operativos en Issues: sitio, piloto multiagente y configuración del backlog.
 - [Closure review (EN)](docs/en/foundations/CLOSURE.md) · [Revisión de cierre (ES)](docs/es/foundations/CLOSURE.md)
 - No dates or production scope are committed / No hay fechas ni alcance productivo comprometidos.

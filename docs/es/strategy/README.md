@@ -1,0 +1,10 @@
+# P01 — Visión, principios y objetivos estratégicos
+
+[English](../../en/strategy/README.md) · [Fundación P00](../foundations/README.md) · [Roadmap](../../../ROADMAP.md)
+
+Diseño conceptual del banco de referencia. Las decisiones aprobadas no implican implementación ni autorización regulatoria.
+
+| ID | Definición | Estado |
+|---|---|---|
+| P01.01 | [Propósito fundamental del banco](P01.01.md) | Aprobada (D) |
+| P01.02 | Visión estratégica y posicionamiento diferencial del Banco Agéntico | Pendiente |

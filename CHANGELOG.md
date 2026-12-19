@@ -1,5 +1,9 @@
 # Changelog / Historial
 
+## Unreleased / Próximos cambios
+
+- P01.01 approved and published in both languages: the bank as a comprehensive financial partner. / P01.01 aprobada y publicada en ambos idiomas: el banco como socio financiero integral.
+
 ## v0.1.0 — Foundation documentation closure / Cierre documental fundacional — 2026-12-19
 
 - P00.17 approved and published; all 17 bilingual records consolidated, closure review and operational Issues recorded; P01 begins. / P00.17 aprobada y publicada; 17 registros bilingües consolidados, revisión de cierre y pendientes registrados en Issues; comienza P01.

@@ -8,7 +8,7 @@ An independent, educational, open-source initiative exploring the business, arch
 
 **Status:** P00 foundations completed (v0.1.0 documentation baseline, not a software release); P01 conceptual banking design begins. No banking software or real financial services are available yet.
 
-[Manifesto](MANIFESTO.md) · [Roadmap](ROADMAP.md) · [Decisions (EN)](docs/en/foundations/README.md) · [Decisiones (ES)](docs/es/foundations/README.md) · [Foundation closure (EN)](docs/en/foundations/CLOSURE.md) · [Cierre fundacional (ES)](docs/es/foundations/CLOSURE.md) · [Journal](journal/README.md) · [Editorial policy / Política editorial](EDITORIAL.md)
+[Manifesto](MANIFESTO.md) · [Roadmap](ROADMAP.md) · [Decisions (EN)](docs/en/foundations/README.md) · [Decisiones (ES)](docs/es/foundations/README.md) · [Strategy P01 (EN)](docs/en/strategy/README.md) · [Estrategia P01 (ES)](docs/es/strategy/README.md) · [Foundation closure (EN)](docs/en/foundations/CLOSURE.md) · [Cierre fundacional (ES)](docs/es/foundations/CLOSURE.md) · [Journal](journal/README.md) · [Editorial policy / Política editorial](EDITORIAL.md)
 
 ## What we are exploring
 
