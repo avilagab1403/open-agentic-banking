@@ -2,6 +2,8 @@
 
 ## Unreleased / Próximos cambios
 
+- P01.04 approved and published in both languages: adaptive and multidirectional bank–customer relationship. / P01.04 aprobada y publicada en ambos idiomas: relación adaptativa y multidireccional entre el banco y el cliente.
+
 - P01.03 approved and published in both languages: integrated set of fundamental and non-negotiable banking principles. / P01.03 aprobada y publicada en ambos idiomas: marco integral de principios bancarios fundamentales e irrenunciables.
 
 - P01.02 approved and published in both languages: balanced leadership in financial ecosystems and contextual financial intelligence. / P01.02 aprobada y publicada en ambos idiomas: liderazgo equilibrado en ecosistemas financieros e inteligencia financiera contextual.

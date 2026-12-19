@@ -9,4 +9,5 @@ Diseño conceptual del banco de referencia. Las decisiones aprobadas no implican
 | P01.01 | [Propósito fundamental del banco](P01.01.md) | Aprobada (D) |
 | P01.02 | [Visión estratégica y posicionamiento diferencial del Banco Agéntico](P01.02.md) | Aprobada (C + D) |
 | P01.03 | [Principios fundamentales e irrenunciables del Banco Agéntico](P01.03.md) | Aprobada (E) |
-| P01.04 | Modelo de relación entre el banco y el cliente | Pendiente |
+| P01.04 | [Modelo de relación entre el banco y el cliente](P01.04.md) | Aprobada (D) |
+| P01.05 | Autonomía, control y soberanía financiera del cliente | Pendiente |
