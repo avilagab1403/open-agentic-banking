@@ -17,6 +17,7 @@ Initial official record. P00 remains open; approved decisions do not constitute 
 | P00.11 | [Experimental scope, restrictions and execution environments](P00.11.md) | Approved (D) |
 | P00.12 | [Incremental construction strategy and public deliverables](P00.12.md) | Approved (D) |
 | P00.13 | [Backlog management, prioritization and dependencies](P00.13.md) | Approved (D) |
-| P00.14 | Quality management, reviews and acceptance criteria | Pending |
+| P00.14 | [Quality management, reviews and acceptance criteria](P00.14.md) | Approved (D) |
+| P00.15 | Project risk management, constraints and feasibility | Pending |
 
 The journal records curated progress and lessons; Git history preserves superseded decisions.

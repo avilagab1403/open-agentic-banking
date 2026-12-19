@@ -2,6 +2,8 @@
 
 ## Unreleased / Próximos cambios
 
+- P00.14 approved and published in both languages: risk-based quality, independent review and acceptance criteria. / P00.14 aprobada y publicada en ambos idiomas: calidad basada en riesgo, revisión independiente y criterios de aceptación.
+
 - P00.13 approved and published in both languages: master backlog, prioritization and dependencies. / P00.13 aprobada y publicada en ambos idiomas: backlog maestro, priorización y dependencias.
 
 - P00.12 approved and published in both languages: incremental construction and public deliverables. / P00.12 aprobada y publicada en ambos idiomas: construcción incremental y entregables públicos.
