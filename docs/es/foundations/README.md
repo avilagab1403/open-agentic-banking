@@ -1,6 +1,6 @@
 # Fundación del proyecto
 
-Registro oficial inicial. P00 continúa abierto; las decisiones aprobadas no constituyen una certificación técnica ni regulatoria.
+Registro oficial v0.1.0. P00 cerrado documentalmente; las decisiones aprobadas no constituyen una certificación técnica ni regulatoria.
 
 | ID | Definición | Estado |
 |---|---|---|
@@ -20,6 +20,8 @@ Registro oficial inicial. P00 continúa abierto; las decisiones aprobadas no con
 | P00.14 | [Gestión de calidad, revisiones y criterios de aceptación](P00.14.md) | Aprobada (D) |
 | P00.15 | [Gestión de riesgos, restricciones y viabilidad del proyecto](P00.15.md) | Aprobada (D) |
 | P00.16 | [Gestión de cambios, evolución y versionado del proyecto](P00.16.md) | Aprobada (D) |
-| P00.17 | Criterios de cierre fundacional y transición hacia el diseño del banco | Pendiente |
+| P00.17 | [Criterios de cierre fundacional y transición hacia el diseño del banco](P00.17.md) | Aprobada (D) |
 
 La bitácora registra avances y lecciones curados; el historial Git conserva las decisiones reemplazadas.
+
+[Revisión de cierre y pendientes operativos](CLOSURE.md)

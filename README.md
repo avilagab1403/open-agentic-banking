@@ -6,9 +6,9 @@
 
 An independent, educational, open-source initiative exploring the business, architecture and operation of agentic banking. The same reference model addresses greenfield banks and modernization of existing institutions. The bank's own app is an optional channel, not a prerequisite for accessing financial capabilities.
 
-**Status:** initial foundations (v0.0.1 documentation baseline, not a software release). No banking software or real financial services are available yet.
+**Status:** P00 foundations completed (v0.1.0 documentation baseline, not a software release); P01 conceptual banking design begins. No banking software or real financial services are available yet.
 
-[Manifesto](MANIFESTO.md) · [Roadmap](ROADMAP.md) · [Decisions (EN)](docs/en/foundations/README.md) · [Decisiones (ES)](docs/es/foundations/README.md) · [Journal](journal/README.md) · [Editorial policy / Política editorial](EDITORIAL.md)
+[Manifesto](MANIFESTO.md) · [Roadmap](ROADMAP.md) · [Decisions (EN)](docs/en/foundations/README.md) · [Decisiones (ES)](docs/es/foundations/README.md) · [Foundation closure (EN)](docs/en/foundations/CLOSURE.md) · [Cierre fundacional (ES)](docs/es/foundations/CLOSURE.md) · [Journal](journal/README.md) · [Editorial policy / Política editorial](EDITORIAL.md)
 
 ## What we are exploring
 

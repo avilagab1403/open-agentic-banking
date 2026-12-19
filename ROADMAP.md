@@ -6,8 +6,8 @@ Alcance propuesto, no cronograma ni compromiso de implementación. Seguridad, ri
 
 | ID | English | Español | State / Estado |
 |---|---|---|---|
-| P00 | Foundations and open-source governance | Fundación y gobierno Open Source | In progress / En curso |
-| P01 | Vision and strategic principles | Visión, principios y objetivos estratégicos | Planned / Previsto |
+| P00 | Foundations and open-source governance | Fundación y gobierno Open Source | Documentation closed / Cerrado documentalmente |
+| P01 | Vision and strategic principles | Visión, principios y objetivos estratégicos | In progress / En curso |
 | P02 | Banking business model and monetization | Modelo de negocio y monetización | Planned / Previsto |
 | P03 | Customers, segmentation and value proposition | Clientes, segmentación y propuesta de valor | Planned / Previsto |
 | P04 | Financial products and services | Productos y servicios financieros | Planned / Previsto |
@@ -33,15 +33,8 @@ Alcance propuesto, no cronograma ni compromiso de implementación. Seguridad, ri
 
 ## Current milestone / Hito actual
 
-- v0.0.1: initial documentation baseline; P00.01–P00.08 approved.
-- Subsequent approved decision / Decisión posterior aprobada: P00.09, hybrid multichannel publishing strategy.
-- Subsequent approved decision / Decisión posterior aprobada: P00.10, multidimensional success criteria and indicators.
-- Subsequent approved decision / Decisión posterior aprobada: P00.11, comprehensive experimental bank and testing ecosystem.
-- Subsequent approved decision / Decisión posterior aprobada: P00.12, incremental construction by capabilities and use cases.
-- Subsequent approved decision / Decisión posterior aprobada: P00.13, hierarchical multidimensional master backlog.
-- Subsequent approved decision / Decisión posterior aprobada: P00.14, comprehensive risk-based quality management.
-- Subsequent approved decision / Decisión posterior aprobada: P00.15, comprehensive preventive and continuous project risk management.
-- Subsequent approved decision / Decisión posterior aprobada: P00.16, hybrid versioning with formal change management.
-- Next / Próximo: P00.17, foundation closure criteria and transition to banking design.
-- Proposed following milestone / Hito posterior propuesto: public documentation website and editorial journal.
+- v0.1.0: P00.01–P00.17 approved, documented and consolidated. / Definiciones aprobadas, documentadas y consolidadas.
+- P01: conceptual banking design begins. / Comienza el diseño conceptual del banco.
+- Operational work remains pending in [GitHub Issues](https://github.com/avilagab1403/open-agentic-banking/issues), including website, agent pilot and backlog configuration. / Pendientes operativos en Issues: sitio, piloto multiagente y configuración del backlog.
+- [Closure review (EN)](docs/en/foundations/CLOSURE.md) · [Revisión de cierre (ES)](docs/es/foundations/CLOSURE.md)
 - No dates or production scope are committed / No hay fechas ni alcance productivo comprometidos.

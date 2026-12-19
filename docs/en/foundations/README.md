@@ -1,6 +1,6 @@
 # Project foundations
 
-Initial official record. P00 remains open; approved decisions do not constitute technical or regulatory certification.
+Official v0.1.0 record. P00 documentation closed; approved decisions do not constitute technical or regulatory certification.
 
 | ID | Decision | Status |
 |---|---|---|
@@ -20,6 +20,8 @@ Initial official record. P00 remains open; approved decisions do not constitute 
 | P00.14 | [Quality management, reviews and acceptance criteria](P00.14.md) | Approved (D) |
 | P00.15 | [Project risk management, constraints and feasibility](P00.15.md) | Approved (D) |
 | P00.16 | [Change management, evolution and project versioning](P00.16.md) | Approved (D) |
-| P00.17 | Foundation closure criteria and transition to banking design | Pending |
+| P00.17 | [Foundation closure criteria and transition to banking design](P00.17.md) | Approved (D) |
 
 The journal records curated progress and lessons; Git history preserves superseded decisions.
+
+[Closure review and operational open items](CLOSURE.md)

@@ -1,6 +1,9 @@
 # Changelog / Historial
 
-## Unreleased / Próximos cambios
+## v0.1.0 — Foundation documentation closure / Cierre documental fundacional — 2026-12-19
+
+- P00.17 approved and published; all 17 bilingual records consolidated, closure review and operational Issues recorded; P01 begins. / P00.17 aprobada y publicada; 17 registros bilingües consolidados, revisión de cierre y pendientes registrados en Issues; comienza P01.
+- Documentation milestone only; no banking software, deployed site or validated multi-agent workflow. / Hito documental exclusivamente; sin software bancario, sitio desplegado ni flujo multiagente validado.
 
 - P00.16 approved and published in both languages: hybrid versioning and formal change management. / P00.16 aprobada y publicada en ambos idiomas: versionado híbrido y gestión formal de cambios.
 
