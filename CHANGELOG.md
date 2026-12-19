@@ -2,6 +2,8 @@
 
 ## Unreleased / Próximos cambios
 
+- P01.02 approved and published in both languages: balanced leadership in financial ecosystems and contextual financial intelligence. / P01.02 aprobada y publicada en ambos idiomas: liderazgo equilibrado en ecosistemas financieros e inteligencia financiera contextual.
+
 - P01.01 approved and published in both languages: the bank as a comprehensive financial partner. / P01.01 aprobada y publicada en ambos idiomas: el banco como socio financiero integral.
 
 ## v0.1.0 — Foundation documentation closure / Cierre documental fundacional — 2026-12-19
