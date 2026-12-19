@@ -2,6 +2,8 @@
 
 ## Unreleased / Próximos cambios
 
+- P00.13 approved and published in both languages: master backlog, prioritization and dependencies. / P00.13 aprobada y publicada en ambos idiomas: backlog maestro, priorización y dependencias.
+
 - P00.12 approved and published in both languages: incremental construction and public deliverables. / P00.12 aprobada y publicada en ambos idiomas: construcción incremental y entregables públicos.
 
 - P00.11 approved and published in both languages: experimental scope, restrictions and planned environments. / P00.11 aprobada y publicada en ambos idiomas: alcance experimental, restricciones y entornos previstos.

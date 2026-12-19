@@ -38,6 +38,7 @@ Alcance propuesto, no cronograma ni compromiso de implementación. Seguridad, ri
 - Subsequent approved decision / Decisión posterior aprobada: P00.10, multidimensional success criteria and indicators.
 - Subsequent approved decision / Decisión posterior aprobada: P00.11, comprehensive experimental bank and testing ecosystem.
 - Subsequent approved decision / Decisión posterior aprobada: P00.12, incremental construction by capabilities and use cases.
-- Next / Próximo: P00.13, backlog management, prioritization and dependencies; review the foundations before declaring P00 complete.
+- Subsequent approved decision / Decisión posterior aprobada: P00.13, hierarchical multidimensional master backlog.
+- Next / Próximo: P00.14, quality management, reviews and acceptance criteria; review the foundations before declaring P00 complete.
 - Proposed following milestone / Hito posterior propuesto: public documentation website and editorial journal.
 - No dates or production scope are committed / No hay fechas ni alcance productivo comprometidos.
