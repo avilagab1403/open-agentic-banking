@@ -2,6 +2,8 @@
 
 ## Unreleased / Próximos cambios
 
+- P01.05 approved and published in both languages: hybrid, granular and configurable customer autonomy. / P01.05 aprobada y publicada en ambos idiomas: autonomía del cliente híbrida, granular y configurable.
+
 - P01.04 approved and published in both languages: adaptive and multidirectional bank–customer relationship. / P01.04 aprobada y publicada en ambos idiomas: relación adaptativa y multidireccional entre el banco y el cliente.
 
 - P01.03 approved and published in both languages: integrated set of fundamental and non-negotiable banking principles. / P01.03 aprobada y publicada en ambos idiomas: marco integral de principios bancarios fundamentales e irrenunciables.
