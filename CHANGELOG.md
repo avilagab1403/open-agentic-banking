@@ -2,6 +2,8 @@
 
 ## Unreleased / Próximos cambios
 
+- P01.10 approved and published in both languages: human accountability and risk-differentiated autonomy. / P01.10 aprobada y publicada en ambos idiomas: responsabilidad humana y autonomía diferenciada por riesgo.
+
 - P01.09 approved and published in both languages: comprehensive, progressive and governed agentic transformation. / P01.09 aprobada y publicada en ambos idiomas: transformación agéntica integral, progresiva y gobernada.
 
 - P01.08 approved and published in both languages: comprehensive financial intelligence and active customer opportunity generation. / P01.08 aprobada y publicada en ambos idiomas: inteligencia financiera integral y generación activa de oportunidades para el cliente.

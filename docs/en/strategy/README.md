@@ -15,4 +15,5 @@ Conceptual design of the reference bank. Approved decisions do not imply impleme
 | P01.07 | [Positioning of the bank within financial and non-financial ecosystems](P01.07.md) | Approved (D) |
 | P01.08 | [Scope of financial intelligence and customer opportunity generation](P01.08.md) | Approved (D) |
 | P01.09 | [Scope of agentic transformation within the banking organization](P01.09.md) | Approved (D) |
-| P01.10 | Role of people and human accountability in the Agentic Bank | Pending |
+| P01.10 | [Role of people and human accountability in the Agentic Bank](P01.10.md) | Approved (D) |
+| P01.11 | Strategic limits of autonomy and AI decisions | Pending |
