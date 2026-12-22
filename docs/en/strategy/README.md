@@ -2,7 +2,7 @@
 
 [Español](../../es/strategy/README.md) · [P00 foundations](../foundations/README.md) · [Roadmap](../../../ROADMAP.md)
 
-Conceptual design of the reference bank. Approved decisions do not imply implementation or regulatory authorization.
+Conceptual design of the reference bank, open in parallel with [first MVP preparation](../mvp/README.md). Approved decisions do not imply implementation or regulatory authorization.
 
 | ID | Decision | Status |
 |---|---|---|

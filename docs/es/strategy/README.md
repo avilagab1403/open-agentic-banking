@@ -2,7 +2,7 @@
 
 [English](../../en/strategy/README.md) · [Fundación P00](../foundations/README.md) · [Roadmap](../../../ROADMAP.md)
 
-Diseño conceptual del banco de referencia. Las decisiones aprobadas no implican implementación ni autorización regulatoria.
+Diseño conceptual del banco de referencia, abierto en paralelo a la [preparación del primer MVP](../mvp/README.md). Las decisiones aprobadas no implican implementación ni autorización regulatoria.
 
 | ID | Definición | Estado |
 |---|---|---|

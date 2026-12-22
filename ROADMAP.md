@@ -31,10 +31,16 @@ Alcance propuesto, no cronograma ni compromiso de implementación. Seguridad, ri
 | P22 | Labs, prototypes and validation | Laboratorios, prototipos y validaciones | Planned / Previsto |
 | P23 | AI-native engineering and multi-agent development | Ingeniería AI-Native y desarrollo multiagente | Planned / Previsto |
 
+## Incremental engineering / Construcción incremental
+
+- Approved approach (option C, 2026-12-22): parallel conceptual design and incremental engineering; complete MVP.01–MVP.05 before first experimental implementation. / Enfoque aprobado (opción C): diseño conceptual y construcción incremental en paralelo; completar MVP.01–MVP.05 antes de la primera implementación experimental.
+- [MVP planning and decisions (EN)](docs/en/mvp/README.md) · [Planificación y definiciones MVP (ES)](docs/es/mvp/README.md)
+- P01 and the remaining blocks stay open; dependencies and blocking controls determine implementation order. / P01 y los demás bloques permanecen abiertos; las dependencias y controles bloqueantes determinan el orden de implementación.
+
 ## Current milestone / Hito actual
 
 - v0.1.0: P00.01–P00.17 approved, documented and consolidated. / Definiciones aprobadas, documentadas y consolidadas.
-- P01: conceptual banking design in progress. P01.01–P01.10 approved; P01.11 pending. / Diseño conceptual del banco en curso. P01.01–P01.10 aprobadas; P01.11 pendiente.
+- P01: conceptual banking design in progress. P01.01–P01.10 approved; P01.11 pending; immediate priority is MVP.01. / Diseño conceptual del banco en curso. P01.01–P01.10 aprobadas; P01.11 pendiente; prioridad inmediata MVP.01.
 - [Strategic decisions (EN)](docs/en/strategy/README.md) · [Definiciones estratégicas (ES)](docs/es/strategy/README.md)
 - Operational work remains pending in [GitHub Issues](https://github.com/avilagab1403/open-agentic-banking/issues), including website, agent pilot and backlog configuration. / Pendientes operativos en Issues: sitio, piloto multiagente y configuración del backlog.
 - [Closure review (EN)](docs/en/foundations/CLOSURE.md) · [Revisión de cierre (ES)](docs/es/foundations/CLOSURE.md)
