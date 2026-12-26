@@ -29,7 +29,7 @@ La opción C permite validar hipótesis mediante entregables visibles, aprender 
 | ID | Definición | Estado |
 |---|---|---|
 | MVP.01 | [Alcance del primer MVP](MVP.01.md) | Aprobada (C) |
-| MVP.02 | Arquitectura tecnológica inicial | Pendiente |
+| MVP.02 | [Arquitectura tecnológica inicial](MVP.02.md) | Aprobada (C) |
 | MVP.03 | Identidad, seguridad y autorización mínima | Pendiente |
 | MVP.04 | Organización del desarrollo multiagente con Codex | Pendiente |
 | MVP.05 | Criterios de aceptación y primer plan de construcción | Pendiente |
