@@ -2,6 +2,8 @@
 
 ## Unreleased / Próximos cambios
 
+- MVP.01 approved and published in both languages: reduced-scope comprehensive experimental bank with inquiries, simulated transfers, financial intelligence and two external channels. / MVP.01 aprobada y publicada en ambos idiomas: banco experimental integral reducido con consultas, transferencias simuladas, inteligencia financiera y dos canales externos.
+
 - Approved parallel conceptual design and incremental engineering (option C); established five enabling MVP decisions and the proposed delivery sequence. / Aprobado el diseño conceptual y la construcción incremental en paralelo (opción C); registradas las cinco definiciones habilitantes del MVP y la secuencia propuesta de entregables. No software implementation yet / Sin implementación de software todavía.
 
 - P01.10 approved and published in both languages: human accountability and risk-differentiated autonomy. / P01.10 aprobada y publicada en ambos idiomas: responsabilidad humana y autonomía diferenciada por riesgo.

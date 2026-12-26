@@ -28,7 +28,7 @@ Option C allows hypotheses to be validated through visible deliverables, learnin
 
 | ID | Decision | Status |
 |---|---|---|
-| MVP.01 | First MVP scope | Pending |
+| MVP.01 | [First MVP scope](MVP.01.md) | Approved (C) |
 | MVP.02 | Initial technology architecture | Pending |
 | MVP.03 | Minimum identity, security and authorization | Pending |
 | MVP.04 | Codex multi-agent engineering organization | Pending |
@@ -47,7 +47,7 @@ MVP numbering identifies enabling decisions and does not replace blocks P00–P2
 | 5 | Detect financial opportunities and produce explained recommendations. |
 | 6 | Execute simulated activities under authorized mandates. |
 
-This sequence is an approved planning direction; the first increment's specific scope will be decided in MVP.01 and dependencies and criteria in MVP.02–MVP.05. It is not a schedule and does not imply delivered capabilities.
+This sequence is an approved planning direction; the first MVP scope is approved in [MVP.01](MVP.01.md) and dependencies and criteria will be refined in MVP.02–MVP.05. It is not a schedule and does not imply delivered capabilities.
 
 ## Conditions
 

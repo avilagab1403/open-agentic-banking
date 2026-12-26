@@ -28,7 +28,7 @@ La opción C permite validar hipótesis mediante entregables visibles, aprender 
 
 | ID | Definición | Estado |
 |---|---|---|
-| MVP.01 | Alcance del primer MVP | Pendiente |
+| MVP.01 | [Alcance del primer MVP](MVP.01.md) | Aprobada (C) |
 | MVP.02 | Arquitectura tecnológica inicial | Pendiente |
 | MVP.03 | Identidad, seguridad y autorización mínima | Pendiente |
 | MVP.04 | Organización del desarrollo multiagente con Codex | Pendiente |
@@ -47,7 +47,7 @@ La numeración MVP identifica decisiones habilitantes y no reemplaza los bloques
 | 5 | Detectar oportunidades financieras y generar recomendaciones explicadas. |
 | 6 | Ejecutar actividades simuladas bajo mandatos autorizados. |
 
-La secuencia es una orientación aprobada para planificar; el alcance concreto del primer incremento se decidirá en MVP.01 y las dependencias y criterios en MVP.02–MVP.05. No constituye un calendario ni implica capacidades construidas.
+La secuencia es una orientación aprobada para planificar; el alcance del primer MVP está aprobado en [MVP.01](MVP.01.md) y las dependencias y criterios se precisarán en MVP.02–MVP.05. No constituye un calendario ni implica capacidades construidas.
 
 ## Condiciones
 
