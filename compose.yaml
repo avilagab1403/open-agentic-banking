@@ -1,0 +1,14 @@
+# Technical bootstrap only. No banking capabilities or real data.
+services:
+  core:
+    build: ./src/core
+    ports:
+      - "127.0.0.1:8081:8080"
+  agent:
+    build: ./src/agent
+    ports:
+      - "127.0.0.1:8082:8000"
+  channel:
+    build: ./src/channel
+    ports:
+      - "127.0.0.1:8083:8080"

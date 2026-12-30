@@ -1,0 +1,44 @@
+name: INC-01 bootstrap
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'scripts/**'
+      - 'compose.yaml'
+      - '.github/workflows/bootstrap.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'scripts/**'
+      - 'compose.yaml'
+      - '.github/workflows/bootstrap.yml'
+permissions:
+  contents: read
+jobs:
+  bootstrap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Agent unit tests
+        run: |
+          python3 -m venv .ci-venv
+          .ci-venv/bin/pip install -r src/agent/requirements-test.txt
+          cd src/agent
+          ../../.ci-venv/bin/python -m unittest discover -s tests -v
+      - name: Validate Compose
+        run: docker compose config --quiet
+      - name: Build all containers
+        run: docker compose build
+      - name: Start technical scaffold
+        run: docker compose up -d
+      - name: HTTP smoke checks
+        run: python3 scripts/smoke.py
+      - name: Collect startup logs
+        if: failure()
+        run: docker compose logs --no-color
+      - name: Stop scaffold
+        if: always()
+        run: docker compose down --volumes
