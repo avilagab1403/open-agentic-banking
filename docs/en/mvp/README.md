@@ -30,7 +30,7 @@ Option C allows hypotheses to be validated through visible deliverables, learnin
 |---|---|---|
 | MVP.01 | [First MVP scope](MVP.01.md) | Approved (C) |
 | MVP.02 | [Initial technology architecture](MVP.02.md) | Approved (C) |
-| MVP.03 | Minimum identity, security and authorization | Pending |
+| MVP.03 | [Minimum identity, security and authorization](MVP.03.md) | Approved (C) |
 | MVP.04 | Codex multi-agent engineering organization | Pending |
 | MVP.05 | Acceptance criteria and initial construction plan | Pending |
 
