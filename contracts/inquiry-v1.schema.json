@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Experimental inquiry contract v1 (proposed, not exposed)",
+  "$defs": {
+    "tool_request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "operation",
+        "account_id"
+      ],
+      "properties": {
+        "operation": {
+          "enum": [
+            "balance",
+            "movements"
+          ]
+        },
+        "account_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,127}(?![\\s\\S])"
+        }
+      }
+    },
+    "balance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "account_id",
+        "currency",
+        "available_balance"
+      ],
+      "properties": {
+        "account_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,127}(?![\\s\\S])"
+        },
+        "currency": {
+          "const": "ARS"
+        },
+        "available_balance": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,17})\\.[0-9]{2}(?![\\s\\S])"
+        }
+      }
+    },
+    "movements": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "account_id",
+        "currency",
+        "movements"
+      ],
+      "properties": {
+        "account_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,127}(?![\\s\\S])"
+        },
+        "currency": {
+          "const": "ARS"
+        },
+        "movements": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "movement_id",
+              "booked_at",
+              "amount"
+            ],
+            "properties": {
+              "movement_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,127}(?![\\s\\S])"
+              },
+              "booked_at": {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{1,9})?(Z|\\+00:00)(?![\\s\\S])"
+              },
+              "amount": {
+                "type": "string",
+                "pattern": "^(?!-0\\.00(?![\\s\\S]))-?(0|[1-9][0-9]{0,17})\\.[0-9]{2}(?![\\s\\S])"
+              }
+            }
+          },
+          "description": "At most 100 rows; movement_id must be unique (enforced by adapter)."
+        }
+      }
+    }
+  },
+  "description": "Select a named schema in $defs via JSON Schema $ref. Runtime validation additionally verifies calendar dates, requested account correspondence, and unique movement IDs."
+}
