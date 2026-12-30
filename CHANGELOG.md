@@ -2,6 +2,8 @@
 
 ## Unreleased / Próximos cambios
 
+- MVP.04 approved and published in both languages: hierarchical Codex coordination, specialized agent roles and independent review; AGENTS.md aligned. / MVP.04 aprobada y publicada en ambos idiomas: coordinación jerárquica con Codex, roles especializados y revisión independiente; AGENTS.md alineado.
+
 - MVP.03 approved and published in both languages: comprehensive, granular and progressive security, including Keycloak identity, revocable consent and transaction authorization. / MVP.03 aprobada y publicada en ambos idiomas: seguridad integral, granular y progresiva, con identidad Keycloak, consentimiento revocable y autorización transaccional.
 
 - MVP.02 approved and published in both languages: hybrid evolutionary architecture and initial technology stack, with identity subject to MVP.03. / MVP.02 aprobada y publicada en ambos idiomas: arquitectura híbrida evolutiva y stack tecnológico inicial, con identidad sujeta a MVP.03.
