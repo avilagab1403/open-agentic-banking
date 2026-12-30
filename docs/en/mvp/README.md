@@ -32,7 +32,7 @@ Option C allows hypotheses to be validated through visible deliverables, learnin
 | MVP.02 | [Initial technology architecture](MVP.02.md) | Approved (C) |
 | MVP.03 | [Minimum identity, security and authorization](MVP.03.md) | Approved (C) |
 | MVP.04 | [Codex multi-agent engineering organization](MVP.04.md) | Approved (C) |
-| MVP.05 | Acceptance criteria and initial construction plan | Pending |
+| MVP.05 | [Acceptance criteria and initial construction plan](MVP.05.md) | Approved (C) |
 
 MVP numbering identifies enabling decisions and does not replace blocks P00–P23. Implementation details will be resolved as needed; blocking risks and controls will not be deferred.
 
@@ -47,7 +47,7 @@ MVP numbering identifies enabling decisions and does not replace blocks P00–P2
 | 5 | Detect financial opportunities and produce explained recommendations. |
 | 6 | Execute simulated activities under authorized mandates. |
 
-This sequence is an approved planning direction; the first MVP scope is approved in [MVP.01](MVP.01.md) and dependencies and criteria will be refined in MVP.02–MVP.05. It is not a schedule and does not imply delivered capabilities.
+This sequence is an approved planning direction; the first MVP scope is approved in [MVP.01](MVP.01.md) and the enabling decisions are approved and the [initial plan](MVP.05.md) guides engineering. It is not a schedule and does not imply delivered capabilities.
 
 ## Conditions
 

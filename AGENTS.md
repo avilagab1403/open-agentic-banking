@@ -14,7 +14,7 @@ These initial instructions implement the approved foundations. The initial organ
 - A01 coordinates architecture, dependencies and integration. Activate A02 core, A03 APIs, A04 identity/security, A05 agentic platform, A06 channels, A07 independent quality review and A08 documentation as needed.
 - Record role, assignment, permitted scope, dependencies, acceptance criteria and evidence before work; never assume all roles are active simultaneously.
 - Use isolated branches/workspaces and pull requests for engineering changes. Independent review and human acceptance apply according to approved risk controls.
-- MVP.05 must establish implementation scope and acceptance criteria before construction; verify the actual Codex environment and pilot capabilities. Disclose limitations rather than claiming unexecuted orchestration.
+- [MVP.05](docs/en/mvp/MVP.05.md) approves the construction plan and acceptance criteria. Begin with technical preparation; verify the actual Codex environment and pilot capabilities. Disclose limitations rather than claiming unexecuted orchestration.
 
 ## Parallel work and verification
 - Record task scope, dependencies, affected files, acceptance criteria and evidence.

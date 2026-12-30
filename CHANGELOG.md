@@ -2,6 +2,8 @@
 
 ## Unreleased / Próximos cambios
 
+- MVP.05 approved and published in both languages: incremental end-to-end engineering, acceptance criteria and transition to technical preparation. / MVP.05 aprobada y publicada en ambos idiomas: construcción incremental de extremo a extremo, criterios de aceptación y transición a preparación técnica.
+
 - MVP.04 approved and published in both languages: hierarchical Codex coordination, specialized agent roles and independent review; AGENTS.md aligned. / MVP.04 aprobada y publicada en ambos idiomas: coordinación jerárquica con Codex, roles especializados y revisión independiente; AGENTS.md alineado.
 
 - MVP.03 approved and published in both languages: comprehensive, granular and progressive security, including Keycloak identity, revocable consent and transaction authorization. / MVP.03 aprobada y publicada en ambos idiomas: seguridad integral, granular y progresiva, con identidad Keycloak, consentimiento revocable y autorización transaccional.
