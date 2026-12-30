@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - 'src/**'
+      - 'tests/**'
+      - 'contracts/**'
       - 'scripts/**'
       - 'compose.yaml'
       - '.github/workflows/bootstrap.yml'
@@ -11,12 +13,24 @@ on:
     branches: [main]
     paths:
       - 'src/**'
+      - 'tests/**'
+      - 'contracts/**'
       - 'scripts/**'
       - 'compose.yaml'
       - '.github/workflows/bootstrap.yml'
 permissions:
   contents: read
 jobs:
+  core-inquiry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Core inquiry domain checks
+        run: dotnet run --project tests/core-inquiry/Banking.Core.Inquiry.Tests.csproj
   bootstrap:
     runs-on: ubuntu-latest
     timeout-minutes: 15
